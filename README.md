@@ -86,7 +86,7 @@ _______     ___    _   _
 
 | project | description | stack | ⭐ |
 | --- | --- | --- | --- |
-| [**Gee**](https://github.com/EvanTop/gee) | macOS 桌面收纳分区 · 拖入即移动 / 四档材质 / 撤销 | `Swift` · `AppKit` · `macOS` | 100 |
+| [**Gee**](https://github.com/EvanTop/gee) | macOS 文件夹映射桌面分区 · 拖入即移动 / 四档材质 / 撤销 | `Swift` · `AppKit` · `macOS` | 100 |
 | [**WorkBuddy-Dashboard**](https://github.com/EvanTop/WorkBuddy-Dashboard) | WorkBuddy 本地使用数据看板 | `HTML` | 8 |
 | [**EvanMarvis**](https://github.com/EvanTop/EvanMarvis) | Marvis 使用统计看板 | `Python` | 1 |
 | [**Smailr 邮件助手**](https://github.com/EvanTop/smailr-mail-assistant) | Smailr 浏览器扩展 · 收件箱 / 多账户 / 提醒 | `JS` · Manifest V3 · Chrome Ext | 2 |
