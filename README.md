@@ -34,7 +34,7 @@ _______     ___    _   _
 </p>
 
 <p align="center">
-  <a href="https://github.com/EvanTop/gee" target="_blank" rel="noopener noreferrer"><b>Gee</b></a> — 桌面划几块半透明分区，拖入即移动，不建副本、不覆盖同名、可撤销。
+  <a href="https://github.com/EvanTop/gee" target="_blank" rel="noopener noreferrer"><b>Gee</b></a> — **极简设计的 macOS 文件管理工具，可将文件夹映射到桌面**
 </p>
 
 <p align="center">
