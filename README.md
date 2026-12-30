@@ -25,11 +25,9 @@ _______     ___    _   _
 
 ### 📌 featured
 
-
-
 <p align="center">
   <a href="https://github.com/EvanTop/gee" target="_blank" rel="noopener noreferrer">
-    <img src="https://github.com/user-attachments/assets/d04f4d97-6660-46c9-bd60-d6dd78b17161" width="820" alt="Gee" />
+    <img src="https://github.com/user-attachments/assets/839a92bd-d5f3-4f03-9e04-f667a36b24a5" width="820" alt="Gee" />
   </a>
 </p>
 
